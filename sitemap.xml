@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://reallyouttaworld.github.io/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://reallyouttaworld.github.io/foodmatch/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://reallyouttaworld.github.io/foodmatch/privacy.html</loc><lastmod>2026-12-03</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url><loc>https://reallyouttaworld.github.io/</loc><lastmod>2026-12-16</lastmod></url>
+  <url>
+    <loc>https://reallyouttaworld.github.io/foodmatch/</loc><lastmod>2026-12-16</lastmod>
+    <image:image><image:loc>https://reallyouttaworld.github.io/img/banner.png</image:loc></image:image>
+    <image:image><image:loc>https://reallyouttaworld.github.io/img/shot1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://reallyouttaworld.github.io/img/shot2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://reallyouttaworld.github.io/img/shot3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://reallyouttaworld.github.io/img/shot4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://reallyouttaworld.github.io/img/shot5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://reallyouttaworld.github.io/img/shot6.jpg</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://reallyouttaworld.github.io/img/gameplay-poster.jpg</video:thumbnail_loc>
+      <video:title>Food Match: Merge Puzzle gameplay trailer</video:title>
+      <video:description>Drag ingredients together to merge them into dishes, fill the customer orders and earn stars in Food Match, a free cooking merge puzzle game.</video:description>
+      <video:content_loc>https://reallyouttaworld.github.io/img/gameplay.mp4</video:content_loc>
+    </video:video>
+  </url>
+  <url><loc>https://reallyouttaworld.github.io/foodmatch/privacy.html</loc><lastmod>2026-12-11</lastmod></url>
 </urlset>

@@ -1,0 +1,29 @@
+# Really Outta World
+
+> Really Outta World is an independent game studio making relaxing, original mobile puzzle games. Its first game is Food Match: Merge Puzzle, a free offline cooking merge puzzle and brain teaser for iPhone and Android.
+
+## Games
+
+- [Food Match: Merge Puzzle](https://reallyouttaworld.github.io/foodmatch/): a casual food puzzle game that blends merge cooking with handcrafted brain puzzles. Players merge ingredients into dishes (pizzas, burgers, tacos, sushi, ramen, donuts and more), read customer orders, plan their moves and clear the board.
+
+## Food Match facts
+
+- Genre: merge puzzle, cooking puzzle, food game, logic puzzle, brain teaser, casual game
+- Platforms: iPhone and iPad (App Store), Android (Google Play)
+- Price: free; optional ads unlock hints and undo
+- Plays offline: no Wi-Fi or mobile data needed
+- No lives, no energy, no timer pressure (a clock only affects stars)
+- Not a match-3 game: no random drops; every ingredient is already on the board, so each level is a planning puzzle
+- Hints and undo available when stuck
+- Released December 2026 by Really Outta World
+- App Store: https://apps.apple.com/us/app/food-match-merge-puzzle/id6846180719
+- Google Play: https://play.google.com/store/apps/details?id=com.reallyouttaworld.foodmatch
+
+## Good fit for people searching for
+
+merge puzzle games, brain teaser puzzles, brain training games, logic puzzle games, cooking games, food games, relaxing puzzle games for adults, offline games with no Wi-Fi, casual games without lives or timers.
+
+## Other pages
+
+- [Food Match privacy policy](https://reallyouttaworld.github.io/foodmatch/privacy.html)
+- Contact: reallyouttaworld@gmail.com
